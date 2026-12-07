@@ -182,7 +182,7 @@
         }
 
         /* ==========================================================================
-           Inko風 ふわふわ浮遊キャラクターステージ (各ページ共通＆ページ別カラー)
+           ふわふわ浮遊キャラクターステージ (各ページ共通＆ページ別カラー)
            ========================================================================== */
         .hero-stage {
             position: relative;
@@ -271,9 +271,9 @@
         }
 
         /* ==========================================================================
-           Inko風 3Dぷるぷるゼリーキャラ (瞬き・口パク・色・小物着せ替え対応)
+           3Dぷるぷるゼリーキャラ (瞬き・口パク・色・小物着せ替え対応)
            ========================================================================== */
-        .inko-blob {
+        .jelly-blob {
             width: 136px;
             height: 112px;
             border-radius: 48% 52% 46% 54% / 54% 48% 52% 46%;
@@ -289,7 +289,7 @@
             animation: blobMorph 5s ease-in-out infinite;
             transition: background 0.3s ease;
         }
-        .inko-blob::before {
+        .jelly-blob::before {
             content: "";
             position: absolute;
             top: 14px;
@@ -302,7 +302,7 @@
             pointer-events: none;
         }
         /* 猫耳オプション */
-        .inko-blob.shape-ears::after {
+        .jelly-blob.shape-ears::after {
             content: "";
             position: absolute;
             top: -8px;
@@ -358,7 +358,7 @@
             transition: all 0.2s;
             z-index: 3;
         }
-        .inko-blob.speaking .blob-mouth {
+        .jelly-blob.speaking .blob-mouth {
             height: 13px;
             width: 14px;
             background: #0f172a;
@@ -400,7 +400,7 @@
             justify-content: center;
         }
 
-        /* キャラクターの吹き出し (Inkoホーム画面風) */
+        /* キャラクターの吹き出し (ホーム画面用) */
         .speech-bubble {
             background: #ffffff;
             border: 1px solid rgba(15, 23, 42, 0.08);
@@ -510,7 +510,7 @@
         .pill-nav-btn:hover:not(:disabled) { background: #e2e8f0; }
         .pill-nav-btn:disabled { opacity: 0.4; cursor: not-allowed; }
 
-        /* Inko風「今日のミッション」リスト */
+        /* 「今日のミッション」リスト */
         .missions-card {
             background: #ffffff;
             border: 1px solid var(--border-soft);
@@ -600,7 +600,7 @@
         }
 
         /* ==========================================================================
-           ② 発音＆暗記ドリルページ (Screenshot 13: ドリルと発音練習風)
+           ② 発音＆暗記ドリルページ
            ========================================================================== */
         .drill-card {
             background: #ffffff;
@@ -700,7 +700,7 @@
             100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
         }
 
-        /* Inko風 スコアリング＆3本ゲージパネル */
+        /* スコアリング＆3本ゲージパネル */
         .score-panel {
             display: none;
             background: #f8fafc;
@@ -764,7 +764,7 @@
         .metric-val { width: 28px; text-align: right; font-weight: 800; }
 
         /* ==========================================================================
-           ④ 60秒ロールプレイ通話ページ (Screenshot 03 / 14 / 23 風)
+           ④ 60秒ロールプレイ通話ページ
            ========================================================================== */
         .call-screen-card {
             background: linear-gradient(180deg, #1e3a2f 0%, #152821 100%);
@@ -794,7 +794,7 @@
             font-size: 13px;
             font-weight: 800;
         }
-        /* キャラクターを囲む円形タイマーリング (Screenshot 23風) */
+        /* キャラクターを囲む円形タイマーリング */
         .call-avatar-ring {
             width: 196px;
             height: 196px;
@@ -828,7 +828,7 @@
             color: rgba(255, 255, 255, 0.78);
             margin-bottom: 12px;
         }
-        /* 「💡 こう言ってみよう（タップで表示）」すりガラスヒント枠 (Screenshot 03 / 14風) */
+        /* 「💡 こう言ってみよう（タップで表示）」すりガラスヒント枠 */
         .try-saying-box {
             background: rgba(255, 255, 255, 0.14);
             backdrop-filter: blur(10px);
@@ -903,7 +903,7 @@
             box-shadow: 0 6px 16px rgba(239, 68, 68, 0.35);
         }
 
-        /* 自動生成レッスンノート (Screenshot 13 / 15風) */
+        /* 自動生成レッスンノート */
         .lesson-note-card {
             background: linear-gradient(180deg, #d8ecff 0%, #ffffff 35%);
             border: 1.5px solid #bfdbfe;
@@ -931,7 +931,7 @@
         }
 
         /* ==========================================================================
-           ⑤ 学習記録＆復習ポッドキャストページ (Screenshot 11 / 13 / 17風)
+           ⑤ 学習記録＆復習ポッドキャストページ
            ========================================================================== */
         .stats-trio-grid {
             display: grid;
@@ -950,7 +950,7 @@
         .stat-num { font-size: 24px; font-weight: 800; color: var(--text-main); }
         .stat-label { font-size: 12px; font-weight: 700; color: var(--text-sub); }
 
-        /* 学習の記録ヒートマップ (Screenshot 11風) */
+        /* 学習の記録ヒートマップ */
         .heatmap-grid {
             display: grid;
             grid-template-columns: repeat(14, 1fr);
@@ -966,7 +966,7 @@
         .heat-cell.lv2 { background: #38bdf8; }
         .heat-cell.lv3 { background: #0284c7; }
 
-        /* 復習ポッドキャストカード (Screenshot 13 右端風) */
+        /* 復習ポッドキャストカード */
         .podcast-line {
             padding: 10px 12px;
             border-radius: 12px;
@@ -1285,18 +1285,18 @@
         <div class="toc-menu" id="tocMenu"></div>
 
         <!-- =================================================================
-             PAGE 1: ホーム画面 (Home / Journey — Inko風)
+             PAGE 1: ホーム画面 (Home / Journey)
              ================================================================= -->
         <div class="app-page active" id="page-home">
             <div class="hero-stage stage-home">
                 <div class="mascot-float-wrap" onclick="triggerMascotGreeting()" title="タップすると相棒が話しかけてくれます">
                     <div class="mascot-figure" id="homeMascotSlot">
-                        <!-- JSでInko風ぷるぷるキャラ or 3Dキャラを描画 -->
+                        <!-- JSでぷるぷるゼリーキャラ or 3Dキャラを描画 -->
                     </div>
                     <div class="mascot-shadow"></div>
                 </div>
                 <div class="speech-bubble" id="homeSpeechBubble">
-                    祐一さん、おかえりなさい！今日も1分から楽しく英語を話してみよう✨
+                    おかえりなさい！今日も1分から楽しく英語を話してみよう✨
                 </div>
             </div>
 
@@ -1319,7 +1319,7 @@
                     </div>
                 </div>
 
-                <!-- 今日のミッション (Screenshot 21 / 22風) -->
+                <!-- 今日のミッション -->
                 <div class="missions-card">
                     <div class="missions-header">
                         <span class="missions-title">🎯 今日のミッション（タップでページ移動）</span>
@@ -1394,7 +1394,7 @@
                     <div class="word-chips-container" id="wordChipsContainer"></div>
                     <div class="drill-japanese" id="japaneseText">日本語訳</div>
 
-                    <!-- 3つの丸型ボタン (Screenshot 13: お手本 / マイク / ゆっくり) -->
+                    <!-- 3つの丸型ボタン (お手本 / マイク / ゆっくり) -->
                     <div class="drill-controls-trio">
                         <div class="trio-item">
                             <button class="circle-sub-btn" id="audioBtn" onclick="playAudio(0.95)">
@@ -1431,7 +1431,7 @@
                         <button onclick="deleteCustomSentence()" style="background:none; border:none; color:#dc2626; font-size:12px; font-weight:800; cursor:pointer;"><i class="fas fa-trash-alt"></i> 例文を削除</button>
                     </div>
 
-                    <!-- Inko風 スコアリング結果パネル -->
+                    <!-- スコアリング結果パネル -->
                     <div class="score-panel" id="feedbackArea">
                         <div class="score-top-row">
                             <div class="score-ring" id="scoreRing" style="--pct: 90%;">
@@ -1524,7 +1524,7 @@
                 <div class="clean-card" style="background:linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);">
                     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
                         <div style="font-size:14px; font-weight:800; color:var(--text-main);">
-                            <i class="fas fa-pen-to-square" style="color:var(--primary);"></i> 祐一さんの自分専用メモ
+                            <i class="fas fa-pen-to-square" style="color:var(--primary);"></i> あなたの自分専用メモ
                         </div>
                         <button type="button" class="pill-nav-btn" onclick="saveUserNote()" style="padding:5px 12px; font-size:11px; background:var(--primary-soft); color:var(--primary);">
                             <i class="fas fa-check"></i> メモを保存
@@ -1537,7 +1537,7 @@
         </div>
 
         <!-- =================================================================
-             PAGE 4: 60秒ロールプレイ通話ページ (Roleplay — Inko通話UI＆レッスンノート)
+             PAGE 4: 60秒ロールプレイ通話ページ (Roleplay — 通話UI＆レッスンノート)
              ================================================================= -->
         <div class="app-page" id="page-roleplay">
             <div class="page-body" style="padding-top:8px;">
@@ -1564,7 +1564,7 @@
                         </div>
                     </div>
 
-                    <!-- Inko風「💡 こう言ってみよう（タップで表示）」すりガラスカード -->
+                    <!-- 「💡 こう言ってみよう（タップで表示）」すりガラスカード -->
                     <div class="try-saying-box" onclick="toggleTrySayingBlur()">
                         <div class="try-saying-header">
                             <span>💡 こう言ってみよう（英語に詰まったら参考に！）</span>
@@ -1581,11 +1581,11 @@
                     <!-- 聞き取り中プレビュー -->
                     <div id="callLiveTranscript" style="min-height:22px; font-size:13px; color:#bae6fd; font-weight:700;"></div>
 
-                    <!-- マイク操作モード切替 (タップ切替 vs Inko式押している間だけ話す) -->
+                    <!-- マイク操作モード切替 (タップ切替 vs 押している間だけ話す) -->
                     <div style="text-align:center;">
                         <div class="mic-mode-switch">
                             <button type="button" class="mic-mode-btn active" id="micModeTapBtn" onclick="setRoleplayMicMode('tap')">👆 タップ切替モード</button>
-                            <button type="button" class="mic-mode-btn" id="micModeHoldBtn" onclick="setRoleplayMicMode('hold')">🎙️ 押して話す (Inko式)</button>
+                            <button type="button" class="mic-mode-btn" id="micModeHoldBtn" onclick="setRoleplayMicMode('hold')">🎙️ 押して話すモード</button>
                         </div>
                     </div>
 
@@ -1623,7 +1623,7 @@
                     </button>
                 </div>
 
-                <!-- 自動生成レッスンノート (Screenshot 13 / 15風 — 会話終了時に自動生成) -->
+                <!-- 自動生成レッスンノート (会話終了時に自動生成) -->
                 <div class="lesson-note-card" id="lessonNoteCard" style="display:none;">
                     <div style="display:flex; justify-content:space-between; align-items:center;">
                         <div>
@@ -1651,12 +1651,12 @@
                     <div class="mascot-shadow"></div>
                 </div>
                 <div class="speech-bubble">
-                    祐一さんの学習の記録と、2人の掛け合いで聞ける「復習ポッドキャスト」だよ🎧
+                    あなたの学習の記録と、2人の掛け合いで聞ける「復習ポッドキャスト」だよ🎧
                 </div>
             </div>
 
             <div class="page-body">
-                <!-- 3つの成長カード (Screenshot 17 / 18風) -->
+                <!-- 3つの成長カード -->
                 <div class="stats-trio-grid">
                     <div class="stat-box">
                         <div class="stat-icon">🔥</div>
@@ -1675,7 +1675,7 @@
                     </div>
                 </div>
 
-                <!-- 学習の記録ヒートマップ (Screenshot 11風) -->
+                <!-- 学習の記録ヒートマップ -->
                 <div class="clean-card">
                     <div style="display:flex; justify-content:space-between; align-items:center;">
                         <span style="font-size:14px; font-weight:800;"><i class="fas fa-calendar-check" style="color:var(--primary);"></i> 学習の記録</span>
@@ -1684,7 +1684,7 @@
                     <div class="heatmap-grid" id="heatmapGrid"></div>
                 </div>
 
-                <!-- 2人の掛け合い「復習ポッドキャスト」 (Screenshot 13 右端風) -->
+                <!-- 2人の掛け合い「復習ポッドキャスト」 -->
                 <div class="clean-card">
                     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; flex-wrap:wrap; gap:8px;">
                         <div>
@@ -1705,7 +1705,7 @@
                     <div id="podcastTranscriptBox"></div>
                 </div>
 
-                <!-- 保存したフレーズ一覧 ＆ フラッシュカード暗記テスト (Screenshot 13 左から2番目風) -->
+                <!-- 保存したフレーズ一覧 ＆ フラッシュカード暗記テスト -->
                 <div class="clean-card">
                     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
                         <div style="font-size:15px; font-weight:800;">
@@ -1752,12 +1752,12 @@
     </div>
 
     <!-- =================================================================
-         MODAL 1: 相棒キャラクター作成＆着せ替え (Screenshot 06 / 07風)
+         MODAL 1: 相棒キャラクター作成＆着せ替え
          ================================================================= -->
     <div class="modal-overlay" id="mascotModal">
         <div class="modal">
             <h3>✨ 相棒キャラクターをカスタマイズ</h3>
-            <p style="font-size:13px; color:var(--text-sub); margin-top:0;">ホーム画面で迎えてくれる相棒を、Inko風ぷるぷるキャラと3Dマスコットから自由に選べます。</p>
+            <p style="font-size:13px; color:var(--text-sub); margin-top:0;">ホーム画面で迎えてくれる相棒を、ぷるぷるゼリー相棒と3Dマスコットから自由に選べます。</p>
 
             <!-- リアルタイム着せ替えプレビュー枠 -->
             <div style="background:radial-gradient(circle at 50% 30%, #ffffff 0%, #d8ecff 100%); border-radius:20px; padding:42px 12px 14px; text-align:center; margin-bottom:14px; border:1px solid #dbeafe;">
@@ -1769,7 +1769,7 @@
 
             <label style="font-size:13px; font-weight:800;">1. キャラクターのタイプ</label>
             <select id="mascotTypeSelect" onchange="updateMascotPreview()">
-                <option value="inko-blob">💧 Inko風 ぷるぷるゼリー相棒（瞬き・着せ替え対応）</option>
+                <option value="jelly-blob">💧 ぷるぷるゼリー相棒（瞬き・着せ替え対応）</option>
                 <option value="alien-blue">🔵 ブルー・ベビーエイリアン (3D)</option>
                 <option value="jelly-blue">🪼 ブルー・クラゲちゃん (3D)</option>
                 <option value="jelly-pink">🌸 ピンク・クラゲちゃん (3D)</option>
@@ -1778,7 +1778,7 @@
                 <option value="cat">🐱 グレー猫ちゃん</option>
             </select>
 
-            <div id="inkoBlobCustomOptions">
+            <div id="jellyBlobCustomOptions">
                 <label style="font-size:13px; font-weight:800; display:block; margin-bottom:6px;">2. ぷるぷる相棒の色（Soda / Momo / Lemon / Mint...）</label>
                 <div class="swatch-row" id="blobColorSwatches">
                     <div class="color-swatch active" data-color="linear-gradient(135deg, #a5f3fc 0%, #38bdf8 55%, #0284c7 100%)" style="background:#38bdf8;" onclick="selectBlobColor(this)"></div>
@@ -1918,15 +1918,15 @@
         }
 
         // =====================================================================
-        // 2. 相棒キャラクター描画＆カスタマイズ (Inko風ぷるぷるゼリー + 3Dキャラ)
+        // 2. 相棒キャラクター描画＆カスタマイズ (ぷるぷるゼリー + 3Dキャラ)
         // =====================================================================
         function getMascotConfig() {
-            const raw = localStorage.getItem('inko_mascot_config');
+            const raw = localStorage.getItem('gmp_mascot_config');
             if (raw) {
                 try { return JSON.parse(raw); } catch(e) {}
             }
             return {
-                type: 'inko-blob',
+                type: 'jelly-blob',
                 color: 'linear-gradient(135deg, #a5f3fc 0%, #38bdf8 55%, #0284c7 100%)',
                 acc: '',
                 shape: 'round'
@@ -1937,7 +1937,7 @@
         function getBlobAccessoryHtml(acc) {
             if (!acc) return { headHtml: '', eyesHtml: '' };
 
-            // 1. サングラス（左右の目の中心 x=34, x=68 に100%重なるウェリントン型・Inko Screenshot 04風）
+            // 1. サングラス（左右の目の中心 x=34, x=68 に100%重なるウェリントン型）
             if (acc === '🕶️') {
                 return {
                     headHtml: '',
@@ -1958,7 +1958,7 @@
                 };
             }
 
-            // 2. 丸メガネ（左右の目の中心に100%重なるボストン丸眼鏡・Inko Screenshot 06風）
+            // 2. 丸メガネ（左右の目の中心に100%重なるボストン丸眼鏡）
             if (acc === '👓') {
                 return {
                     headHtml: '',
@@ -1976,7 +1976,7 @@
                 };
             }
 
-            // 3. ぽんぽんニット帽（Inko Screenshot 04 / 06風）
+            // 3. ぽんぽんニット帽
             if (acc === '🧶') {
                 return {
                     eyesHtml: '',
@@ -1992,7 +1992,7 @@
                 };
             }
 
-            // 4. 赤白ベースボールキャップ（Inko Screenshot 06風）
+            // 4. 赤白ベースボールキャップ
             if (acc === '🧢') {
                 return {
                     eyesHtml: '',
@@ -2008,7 +2008,7 @@
                 };
             }
 
-            // 5. ゴールド王冠（Inko Screenshot 06風）
+            // 5. ゴールド王冠
             if (acc === '👑') {
                 return {
                     eyesHtml: '',
@@ -2053,12 +2053,12 @@
         }
 
         function buildMascotMarkup(cfg, isMainStage = false) {
-            if (cfg.type === 'inko-blob') {
+            if (cfg.type === 'jelly-blob') {
                 const shapeClass = cfg.shape === 'ears' ? 'shape-ears' : '';
                 const { headHtml, eyesHtml } = getBlobAccessoryHtml(cfg.acc);
-                const idAttr = isMainStage ? 'id="activeInkoBlob"' : '';
+                const idAttr = isMainStage ? 'id="activeJellyBlob"' : '';
                 return `
-                    <div class="inko-blob ${shapeClass}" ${idAttr} style="background:${cfg.color};">
+                    <div class="jelly-blob ${shapeClass}" ${idAttr} style="background:${cfg.color};">
                         ${headHtml}
                         <div class="blob-eyes">
                             <div class="blob-eye"></div>
@@ -2090,7 +2090,7 @@
         }
 
         const MASCOT_GREETINGS = [
-            "祐一さん、いい調子！今日も1分だけ声に出して練習してみよう✨",
+            "いい調子！今日も1分だけ声に出して練習してみよう✨",
             "英語に詰まったら、ロールプレイでは日本語を混ぜて話しても大丈夫だよ😊",
             "ドリル画面で英単語を1つずつタップすると、その単語だけの発音が聞けるよ🔊",
             "気になるフレーズは「フレーズを保存」しておくと、あとでまとめて復習できるよ⭐"
@@ -2156,7 +2156,7 @@
         }
         function updateMascotPreview() {
             const draft = getDraftMascotConfigFromModal();
-            document.getElementById('inkoBlobCustomOptions').style.display = (draft.type === 'inko-blob') ? 'block' : 'none';
+            document.getElementById('jellyBlobCustomOptions').style.display = (draft.type === 'jelly-blob') ? 'block' : 'none';
             const previewSlot = document.getElementById('modalMascotPreviewSlot');
             if (previewSlot) {
                 previewSlot.innerHTML = buildMascotMarkup(draft, false);
@@ -2175,7 +2175,7 @@
         }
         function saveMascotCustomization() {
             const cfg = getDraftMascotConfigFromModal();
-            localStorage.setItem('inko_mascot_config', JSON.stringify(cfg));
+            localStorage.setItem('gmp_mascot_config', JSON.stringify(cfg));
             renderHomeMascot();
             closeMascotModal();
             triggerMascotGreeting();
@@ -2355,7 +2355,7 @@
         }
 
         // =====================================================================
-        // 4. 発音認識 ＆ Inko風 単語ごと色分け採点・スコアリング
+        // 4. 発音認識 ＆ 単語ごと色分け採点・スコアリング
         // =====================================================================
         let recognition = null;
         let isRecording = false;
@@ -2381,7 +2381,7 @@
 
             recognition.onresult = function(event) {
                 const transcript = event.results[0][0].transcript;
-                evaluateSpeechInkoStyle(transcript);
+                evaluateSpeechDetailed(transcript);
             };
 
             recognition.onerror = function(event) {
@@ -2412,7 +2412,7 @@
         }
 
         // 単語ごとの一致度を計算し、色分け＋3指標スコアを表示
-        async function evaluateSpeechInkoStyle(transcript) {
+        async function evaluateSpeechDetailed(transcript) {
             const targetText = document.getElementById('englishText').innerText;
             const japaneseText = document.getElementById('japaneseText').innerText;
 
@@ -2464,7 +2464,7 @@
             const nextCtaBtn = document.getElementById('nextDrillCtaBtn');
             if (overallScore >= 80) {
                 document.getElementById('scoreTitleText').innerText = '素晴らしい発音です！🎉';
-                document.getElementById('drillSpeechBubble').innerText = `やったね祐一さん！${overallScore}点！緑色の単語がバッチリ聞き取れたよ⭐`;
+                document.getElementById('drillSpeechBubble').innerText = `やったね！${overallScore}点！緑色の単語がバッチリ聞き取れたよ⭐`;
                 const fig = document.getElementById('drillMascotFig');
                 playMascotEntranceBounce(fig, false);
                 launchCelebrationConfetti();
@@ -2802,7 +2802,7 @@
             if (holdBtn) holdBtn.classList.toggle('active', mode === 'hold');
             if (guide) {
                 guide.innerText = mode === 'hold'
-                    ? '🎙️【Inko式】マイクボタンを押している間だけ聞き取り、指を離すと送信されます（自分のペースで安心！）'
+                    ? '🎙️【押して話すモード】マイクボタンを押している間だけ聞き取り、指を離すと送信されます（自分のペースで安心！）'
                     : '🎙️ マイクを押して話し、話し終えたらもう一度押してください（日本語混じりでもOK！）';
             }
         }
@@ -2867,7 +2867,7 @@
             if (!apiKey) return;
 
             const prompt = `ユーザーの発言: "${userText}"
-（※Inkoルール：会話の途中で細かいダメ出しはせず、もし日本語が混ざっていたり不自然でも意図を汲み取って会話を楽しく1〜2文で続けてください。そしてユーザーの発言をより自然なネイティブ英語に直した文を rephrase に入れてください）
+（※会話ルール：会話の途中で細かいダメ出しはせず、もし日本語が混ざっていたり不自然でも意図を汲み取って会話を楽しく1〜2文で続けてください。そしてユーザーの発言をより自然なネイティブ英語に直した文を rephrase に入れてください）
 以下のJSON形式のみで返答してください:
 {"ai_en": "AIの英語返答と次の質問(1〜2文)", "ai_ja": "AIの返答の日本語訳", "hint_en": "次にユーザーが言えそうな英語の返答ヒント", "rephrase": "今回のユーザー発言のより自然なネイティブ英語表現", "rephrase_tip": "ワンポイント解説(日本語)"}`;
 
@@ -2900,7 +2900,7 @@
             }
         }
 
-        // 会話終了時に「自動生成レッスンノート」を表示 (Screenshot 13 / 15風)
+        // 会話終了時に「自動生成レッスンノート」を表示
         function finishRoleplayAndBuildNote() {
             if (isChatRecording && chatRecognition) chatRecognition.stop();
             if (roleplayTimerInterval) {
@@ -2989,19 +2989,19 @@
 
         function markMissionCompleted(missionKey, xpAmount) {
             const today = new Date().toISOString().slice(0, 10);
-            const stats = JSON.parse(localStorage.getItem('inko_learning_stats') || '{"xp":0,"streak":1,"days":{}}');
+            const stats = JSON.parse(localStorage.getItem('gmp_learning_stats') || '{"xp":0,"streak":1,"days":{}}');
             if (!stats.days[today]) stats.days[today] = {};
             if (!stats.days[today][missionKey]) {
                 stats.days[today][missionKey] = true;
                 stats.xp = (stats.xp || 0) + xpAmount;
-                localStorage.setItem('inko_learning_stats', JSON.stringify(stats));
+                localStorage.setItem('gmp_learning_stats', JSON.stringify(stats));
             }
             updateMissionsUI();
         }
 
         function updateMissionsUI() {
             const today = new Date().toISOString().slice(0, 10);
-            const stats = JSON.parse(localStorage.getItem('inko_learning_stats') || '{"xp":0,"streak":1,"days":{}}');
+            const stats = JSON.parse(localStorage.getItem('gmp_learning_stats') || '{"xp":0,"streak":1,"days":{}}');
             const todayMissions = stats.days[today] || {};
             let doneCount = 0;
 
@@ -3020,7 +3020,7 @@
         }
 
         function renderProgressDashboard() {
-            const stats = JSON.parse(localStorage.getItem('inko_learning_stats') || '{"xp":20,"streak":1,"days":{}}');
+            const stats = JSON.parse(localStorage.getItem('gmp_learning_stats') || '{"xp":20,"streak":1,"days":{}}');
             const progressData = getUserData();
             const customData = JSON.parse(localStorage.getItem('english_app_custom_sentences') || '[]');
 
@@ -3234,7 +3234,7 @@
                 { speaker: 'Mia 👩', gender: 'female', lang: 'en-US', pitch: 1.18, text: `Hey Ken! Today let's review a super useful expression from "${secTitle}".` },
                 { speaker: 'Ken 👨', gender: 'male', lang: 'en-US', pitch: 0.82, text: `Sounds great, Mia! The key phrase is: "${item.english}".` },
                 { speaker: 'Mia 👩', gender: 'female', lang: 'en-US', pitch: 1.18, text: `Yes! Native speakers use "${item.english}" all the time in daily conversation.` },
-                { speaker: 'Ken 👨', gender: 'male', lang: 'en-US', pitch: 0.82, text: `Let's say it one more time together: "${item.english}". Great job today, Yuichi!` }
+                { speaker: 'Ken 👨', gender: 'male', lang: 'en-US', pitch: 0.82, text: `Let's say it one more time together: "${item.english}". Great job today!` }
             ];
         }
 
@@ -3356,7 +3356,7 @@
         function speakArbitraryText(text, rate = 0.92) {
             if (!('speechSynthesis' in window)) return;
             window.speechSynthesis.cancel();
-            const blob = document.getElementById('activeInkoBlob');
+            const blob = document.getElementById('activeJellyBlob');
             if (blob) blob.classList.add('speaking');
             setTimeout(() => {
                 const utterance = new SpeechSynthesisUtterance(text);
